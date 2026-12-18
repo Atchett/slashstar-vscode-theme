@@ -7,6 +7,10 @@
   "license": "MIT",
   "icon": "images/icon.png",
   "homepage": "https://slashstar.store",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Atchett/slashstar-vscode-theme"
+  },
   "galleryBanner": {
     "color": "#0F1013",
     "theme": "dark"
