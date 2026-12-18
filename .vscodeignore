@@ -1,0 +1,6 @@
+build/**
+node_modules/**
+*.vsix
+.gitignore
+.vscode/**
+PUBLISHING.md

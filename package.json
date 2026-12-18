@@ -1,0 +1,49 @@
+{
+  "name": "slashstar-theme",
+  "displayName": "SlashStar Theme",
+  "description": "VS Code's default Dark Modern and Light Modern syntax colours, with SlashStar green accents and near-black and off-white panels.",
+  "version": "1.0.0",
+  "publisher": "slashstar",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "homepage": "https://slashstar.store",
+  "galleryBanner": {
+    "color": "#0F1013",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "green",
+    "slashstar",
+    "slash star"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "SlashStar Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/slashstar-dark-color-theme.json"
+      },
+      {
+        "label": "SlashStar Light",
+        "uiTheme": "vs",
+        "path": "./themes/slashstar-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "fetch-upstream": "for f in dark_modern dark_plus dark_vs light_modern light_plus light_vs; do curl -sfo build/upstream/$f.json https://raw.githubusercontent.com/microsoft/vscode/main/extensions/theme-defaults/themes/$f.json; done",
+    "package": "npm run build && npx @vscode/vsce package --allow-missing-repository",
+    "publish:vscode": "npx @vscode/vsce publish --allow-missing-repository",
+    "publish:openvsx": "npx ovsx publish slashstar-theme-$npm_package_version.vsix"
+  }
+}
