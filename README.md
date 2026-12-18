@@ -6,8 +6,13 @@ Your code looks exactly as it does in VS Code's default **Dark Modern** and **Li
 
 ## Themes
 
-- **SlashStar Dark**: near-black panels, green accents, Dark Modern syntax colours
-- **SlashStar Light**: off-white panels, green accents, Light Modern syntax colours
+**SlashStar Dark**: near-black panels, green accents, Dark Modern syntax colours
+
+![SlashStar Dark](screenshots/slashstar-dark.png)
+
+**SlashStar Light**: off-white panels, green accents, Light Modern syntax colours
+
+![SlashStar Light](screenshots/slashstar-light.png)
 
 ## Install
 

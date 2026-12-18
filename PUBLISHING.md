@@ -57,12 +57,8 @@ npx ovsx publish slashstar-theme-1.0.0.vsix -p <token>
 2. Add a line to `CHANGELOG.md`.
 3. `npm run package`, then publish to both stores as above.
 
-## Once it's on GitHub
+## Screenshots
 
-Add a `"repository"` field to `package.json`, e.g.
-
-```json
-"repository": { "type": "git", "url": "https://github.com/<you>/slashstar-vscode-theme" }
-```
-
-Then you can add screenshots to the README with relative paths (the Marketplace resolves them through the repository), and the `--allow-missing-repository` flags in `package.json` can go.
+The README's screenshots are loaded from the GitHub repo (`main` branch), not from the .vsix.
+Push to GitHub before publishing, or the listing will show broken images.
+To update them, replace the files in `screenshots/` and push. No re-publish needed.
